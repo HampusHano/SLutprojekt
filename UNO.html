@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNO</title>
+
+    <link rel="stylesheet" href="UNO.css" />
+  </head>
+
+  <body>
+    <div class="header">
+      <h1>UNO</h1>
+
+      <nav>
+        <a href="#sect-1">Startsida</a>
+        <a href="#sect-2">Om oss</a>
+        <a href="#sect-3">Kontakt</a>
+      </nav>
+    </div>
+
+    <section id="sect-1">
+      <img id="bakgrundsbild" src="blomkrans.png" alt="bakgrundsbild" />
+      <div class="grejer">
+        <h1 id="titel">UNO</h1>
+
+        <h2>Fine Dining Experience</h2>
+
+        <p>Välkommen till UNO! Vi är super glada att ha dig här.</p>
+
+        <a href="Meny.html" id="meny-link">Menyn</a>
+
+        <a href="Bord.html" id="bord-link" target="_blank">Boka bord</a>
+      </div>
+    </section>
+
+    <section id="sect-2">
+      <div class="content">
+        <div class="vänster">
+          <div class="fade-in">
+            <img src="bild.på.kött.med.rödvin.png" alt="Oxfilé" />
+
+            <h1 class="text-under-mat-vänster">
+              Grillad oxfilé med rödvinssås, potatispuré och sparris
+            </h1>
+          </div>
+
+          <div class="fade-in">
+            <img src="lax.med.rotfrukter.png" alt="Lax" />
+
+            <h1 class="text-under-mat-vänster">
+              Halstrad lax med citronsmör, primörer och dillolja
+            </h1>
+          </div>
+        </div>
+
+        <div class="mitten fade-in">
+          <h1 id="om-oss">Om oss</h1>
+
+          <p class="om-oss-text">
+            Välkommen till UNO – en restaurang där god mat och härlig stämning
+            står i centrum.
+          </p>
+
+          <p class="om-oss-text">
+            Hos oss handlar det inte bara om att äta, utan om att känna sig
+            välkommen från första stund.
+          </p>
+
+          <p class="om-oss-text">
+            Vi vill skapa en plats där människor kan samlas, umgås och njuta av
+            riktigt bra mat i en varm och avslappnad miljö.
+          </p>
+
+          <p class="om-oss-text">
+            På UNO kombinerar vi eleganta smaker med en varm och avslappnad
+            atmosfär för att skapa en upplevelse utöver det vanliga.
+          </p>
+
+          <p class="om-oss-text">
+            Våra rätter tillagas med noggrant utvalda råvaror och en passion för
+            kvalitet i varje detalj.
+          </p>
+
+          <p class="om-oss-text">
+            Oavsett om du besöker oss för en middag med vänner eller en speciell
+            kväll vill vi att varje stund hos UNO ska kännas minnesvärd.
+          </p>
+
+          <h1 id="välkommen">Välkommen till UNO!</h1>
+        </div>
+
+        <div class="höger">
+          <div class="fade-in">
+            <img src="bild.på.rissoto.png" alt="Risotto" />
+
+            <h1 class="text-under-mat-höger">
+              Risotto med tryffel, svamp och parmesan
+            </h1>
+          </div>
+
+          <div class="fade-in">
+            <img src="bild.på.pasta.pesto.png" alt="Pasta pesto" />
+
+            <h1 class="text-under-mat-höger">
+              Krämig pesto, parmesan och pinjenötter
+            </h1>
+          </div>
+        </div>
+      </div>
+
+      <img id="dekorationsbild" src="kransgrej.png" alt="Dekoration" />
+    </section>
+
+    <section id="sect-3">
+      <div class="lager1">
+        <div class="vänster fade-in">
+          <img src="award.UNO.michelin.png" alt="Michelin award" />
+        </div>
+
+        <div class="mitten3 fade-in">
+          <div class="kontaktbok">
+            <h1>Kontakt</h1>
+
+            <p>Telefon: 0771-234567</p>
+
+            <p>E-post: info@uno.se</p>
+
+            <p>Adress: Storgatan 6, Stockholm</p>
+          </div>
+        </div>
+
+        <div class="höger3 fade-in">
+          <div class="opptetider">
+            <h1>Öppettider</h1>
+
+            <p>Måndag - Fredag: 17:00 - 22:00</p>
+
+            <p>Lördag: 18:00 - 23:00</p>
+
+            <p>Söndag: 18:00 - 22:00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lager2">
+        <div class="fade-in">
+          <img src="award.UNO.top.50.png" alt="Top 50 award" />
+        </div>
+
+        <div class="fade-in">
+          <img id="logga" src="logga.UNO.png" alt="UNO logga" />
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const fadeElements = document.querySelectorAll(".fade-in");
+
+      window.addEventListener("scroll", () => {
+        fadeElements.forEach((element) => {
+          const elementTop = element.getBoundingClientRect().top;
+
+          if (elementTop < window.innerHeight - 100) {
+            element.classList.add("show");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

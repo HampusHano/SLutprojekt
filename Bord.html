@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNO Restaurang</title>
+    <link rel="stylesheet" href="Bord.css" />
+  </head>
+  <body>
+    <section class="booking-section">
+      <h1>Boka bord på UNO</h1>
+      <p>Fyll i formuläret nedan för att reservera ett bord hos oss.</p>
+
+      <form class="booking-form">
+        <input type="text" placeholder="Namn" required />
+        <input type="email" placeholder="E-post" required />
+        <input type="tel" placeholder="Telefonnummer" required />
+
+        <input type="date" required />
+        <input type="time" required />
+
+        <select required>
+          <option value="">Antal personer</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5+</option>
+        </select>
+
+        <button type="submit">Boka bord</button>
+      </form>
+    </section>
+  </body>
+</html>
